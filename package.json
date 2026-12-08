@@ -1,6 +1,6 @@
 {
   "name": "korean-pension-history",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "연금 가입내역·경력·일시금·수급 내역과 개인회생용 확인서를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean pension membership history, career, lump-sum and benefit records.",
   "keywords": [
     "korean",
