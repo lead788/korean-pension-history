@@ -1,0 +1,53 @@
+{
+  "name": "korean-pension-history",
+  "version": "1.0.0",
+  "description": "연금 가입내역·경력·일시금·수급 내역과 개인회생용 확인서를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean pension membership history, career, lump-sum and benefit records.",
+  "keywords": [
+    "korean",
+    "korea",
+    "pension-history",
+    "pension-benefit",
+    "career-record",
+    "연금가입내역",
+    "연금경력",
+    "연금수급",
+    "일시금",
+    "연금소득",
+    "개인회생연금",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_nps_join_history?utm_source=npm&utm_medium=lib&utm_campaign=korean-pension-history",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-pension-history.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-pension-history/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
