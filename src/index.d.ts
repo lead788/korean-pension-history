@@ -86,9 +86,9 @@ export interface RequestNpsCareerCertInput {
 	lang?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금 연금산정용 가입내역 확인서 조회 요청 */
@@ -116,9 +116,9 @@ export interface RequestNpsLumpSumCertInput {
 	lang?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금 일시금 지급내역 조회 요청 */
@@ -146,9 +146,9 @@ export interface RequestNpsPensionPaymentCertInput {
 	lang?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금 수급증명서 재 조회 요청 */
@@ -176,9 +176,9 @@ export interface RequestNpsPensionTaxCertInput {
 	year?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금 연금소득 원천징수영수증 조회 요청 */
@@ -204,9 +204,9 @@ export interface RequestNpsRehabilitationCertInput {
 	telco?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금 개인회생 신청용 확인서 조회 요청 */
